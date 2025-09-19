@@ -1,0 +1,31 @@
+{
+  "data_dir": "../clip_features",
+  "output_dir": "./results",
+  
+  "feature_dim": 768,
+  "data_batch_size": 50000,
+  "max_memory_gb": 96,
+  "temp_dir": "./temp_20M",
+  
+  "max_gpus": 8,
+  "gpu_temp_memory": 2147483648,
+  
+  "coarse_clusters": 1000,
+  "fine_clusters": 100,
+  "kmeans_niter": 1000,
+  
+  "use_pca": true,
+  "pca_dim": 128,
+  "pca_batch_size": 100000,
+  
+  "normalize_features": true,
+  
+  "samples_per_cluster": 20,
+  "sample_selection_method": "hierarchical_diverse",
+  
+  "resume": false,
+  "save_intermediate_results": true,
+  "cleanup_temp_files": false,
+  
+  "log_level": "INFO"
+}
